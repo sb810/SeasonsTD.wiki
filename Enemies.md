@@ -1,0 +1,3 @@
+- Stealth enemies  
+  - fade as they get further from the player (actually 100% invisible)
+  - detectable by special towers/upgrades
