@@ -1,0 +1,3 @@
+- Terrain has an effect on player speed  
+  - Water slows the player down  
+- Tweaks allow altering pathfinding (making it more efficient e.g. by taking bridges)
